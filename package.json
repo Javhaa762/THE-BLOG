@@ -1,0 +1,1 @@
+{"name":"the-blog","private":true,"scripts":{"dev":"next dev","build":"next build","start":"next start"},"dependencies":{"@fontsource/inter":"^5.3.2","next":"^16.5.3","nodemailer":"^10.6.7","react":"^19.3.1","react-dom":"^19.3.1"},"devDependencies":{"playwright":"^1.66.1","prettier":"^3.10.3"}}
